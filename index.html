@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Routes | Wayfinding demo</title><link rel="stylesheet" href="product.css"><script src="app.js" defer></script><link rel="stylesheet" href="motion.css">
+<script src="motion.js" defer></script>
+</head>
+<body class="routes">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span class="mark">C</span>Campus Routes</a><a href="https://feronic77.github.io/project-demos/">All demos</a></div></header>
+<main class="shell workspace" id="content">
+  <div class="page-heading"><div><h1>Plan your walk</h1><p>Find the quickest route across a sample campus, with an option to avoid stairs.</p></div></div>
+  <div class="map-layout">
+    <section class="surface route-controls"><h2>Route settings</h2>
+      <form id="route">
+        <label for="start">Starting point</label><select id="start"></select>
+        <label for="end">Destination</label><select id="end"></select>
+        <label class="toggle"><input id="stepfree" type="checkbox"> Avoid stairs</label>
+        <div class="toolbar"><button>Find route</button><button id="swap" type="button" class="quiet">Swap stops</button></div>
+      </form>
+      <div class="directions"><h3>Directions</h3><div id="directions" role="status"></div></div>
+    </section>
+    <section class="surface map-panel"><div class="panel-heading"><h2>Campus map</h2><p>Schematic · estimated walking times</p></div>
+      <canvas id="map" width="800" height="510" aria-hidden="true"></canvas>
+      <p class="map-key"><span><i class="legend route"></i> Selected route</span><span><i class="legend stairs"></i> Stairs</span></p>
+    </section>
+  </div>
+</main>
+
+</body></html>
